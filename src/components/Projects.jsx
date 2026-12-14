@@ -2,6 +2,9 @@ import { useEffect, useState, useRef } from 'react';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 import { playSciFiSound } from '../utils/audio';
+import agentGuardImg from '../assets/agentguard-ai.jpg';
+import sbfrBankingImg from '../assets/sbfr-banking.jpg';
+import finoraFinanceImg from '../assets/finora-finance.jpg';
 
 export default function Projects() {
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -12,6 +15,27 @@ export default function Projects() {
   const [cardsPerPage, setCardsPerPage] = useState(3);
 
   const allProjects = [
+    {
+      title: "AgentGuard AI – AI Payment Firewall",
+      description: "PayPal Hackathon prototype making autonomous AI shopping safer through financial policies, intelligent risk analysis, and secure payment authorization.",
+      tags: ["OpenAI", "PayPal", "AI Agents", "Payment Security", "Risk Analysis"],
+      link: "https://lnkd.in/gw2xRn5c",
+      image: agentGuardImg
+    },
+    {
+      title: "SBFR Digital Banking Platform",
+      description: "Full-stack digital banking platform with JWT auth, RBAC, account management, deposits/withdrawals, loan applications with EMI calculator, admin approvals, and AES-256 encryption.",
+      tags: ["Java", "Spring Boot", "Spring Security", "React", "TypeScript", "MongoDB", "Docker"],
+      link: "https://lnkd.in/drxGjWwf",
+      image: sbfrBankingImg
+    },
+    {
+      title: "FINORA – Personal Finance Manager",
+      description: "Full-stack personal finance app featuring multi-bank double-entry ledger tracking, smart expense splits & lending, subscription & cash flow analytics, and an AI savings coach.",
+      tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Recharts", "MongoDB", "AI"],
+      link: "https://lnkd.in/dpjfzVwN",
+      image: finoraFinanceImg
+    },
     {
       title: "Kaipulla Realtime Voting Portal",
       description: "Interactive real-time poll system with dynamic voting analytics, live chat streams, and instant WebSocket updates.",
@@ -228,7 +252,7 @@ export default function Projects() {
                               <div className="absolute inset-0 bg-gradient-to-t from-gray-950 via-transparent to-transparent opacity-80" />
 
                               <div className="absolute top-3 left-3 px-2.5 py-1 bg-black/80 border border-cyan-500/40 rounded text-[10px] font-mono text-cyan-300 backdrop-blur-sm">
-                                PROJ_0{globalIndex + 1}
+                                PROJ_{String(globalIndex + 1).padStart(2, '0')}
                               </div>
                             </div>
 
@@ -270,15 +294,17 @@ export default function Projects() {
                                     </svg>
                                     LIVE DEMO
                                   </a>
-                                  <a
-                                    href={project.github}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    onClick={() => playSciFiSound('click')}
-                                    className="px-4 py-2 bg-gray-950 border border-cyan-500/30 hover:border-cyan-400 text-cyan-300 hover:text-white text-xs font-mono rounded-lg transition-all"
-                                  >
-                                    SOURCE
-                                  </a>
+                                  {project.github && (
+                                    <a
+                                      href={project.github}
+                                      target="_blank"
+                                      rel="noopener noreferrer"
+                                      onClick={() => playSciFiSound('click')}
+                                      className="px-4 py-2 bg-gray-950 border border-cyan-500/30 hover:border-cyan-400 text-cyan-300 hover:text-white text-xs font-mono rounded-lg transition-all"
+                                    >
+                                      SOURCE
+                                    </a>
+                                  )}
                                 </div>
                               </div>
                             </div>
@@ -358,7 +384,7 @@ export default function Projects() {
                   <div className="absolute inset-0 bg-gradient-to-t from-gray-950 via-transparent to-transparent opacity-80" />
 
                   <div className="absolute top-3 left-3 px-2.5 py-1 bg-black/80 border border-cyan-500/40 rounded text-[10px] font-mono text-cyan-300 backdrop-blur-sm">
-                    PROJ_0{index + 1}
+                    PROJ_{String(index + 1).padStart(2, '0')}
                   </div>
                 </div>
 
@@ -397,15 +423,17 @@ export default function Projects() {
                         </svg>
                         LIVE DEMO
                       </a>
-                      <a
-                        href={project.github}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        onClick={() => playSciFiSound('click')}
-                        className="px-4 py-2 bg-gray-950 border border-cyan-500/30 hover:border-cyan-400 text-cyan-300 hover:text-white text-xs font-mono rounded-lg transition-all"
-                      >
-                        SOURCE
-                      </a>
+                      {project.github && (
+                        <a
+                          href={project.github}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={() => playSciFiSound('click')}
+                          className="px-4 py-2 bg-gray-950 border border-cyan-500/30 hover:border-cyan-400 text-cyan-300 hover:text-white text-xs font-mono rounded-lg transition-all"
+                        >
+                          SOURCE
+                        </a>
+                      )}
                     </div>
                   </div>
                 </div>
