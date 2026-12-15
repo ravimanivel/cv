@@ -19,8 +19,8 @@ export const SITE_PROFILE = {
   github: "https://github.com/ravimanivel",
   linkedin: "https://www.linkedin.com/in/ravi-manivel-87887a254/",
   website: "https://ravimanivel.github.io/websites/",
-  resumePath: "/assets/aistudio/Ravi-M-Full-Stack-Developer_391b7355.pdf",
-  resumeFileName: "Ravi-M-Full-Stack-Developer.pdf",
+  resumePath: "/assets/aistudio/Ravi M – Full Stack Developer Resume.pdf",
+  resumeFileName: "Ravi M – Full Stack Developer Resume.pdf",
   languages: ["English", "Tamil"],
   softSkills: ["Problem Solving", "Critical Thinking", "Teamwork"],
   education: {
