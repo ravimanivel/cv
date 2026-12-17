@@ -2,8 +2,39 @@ import type { ProjectItem } from "@/types";
 
 export const FEATURED_PROJECTS: ProjectItem[] = [
   {
-    id: "agentguard-ai-payment-firewall",
+    id: "chrome-glass-browser",
     index: "01",
+    title: "Chrome Glass – Transparent Chromium Browser",
+    category: "Desktop Browser · Windows 11",
+    year: "2026",
+    summary:
+      "Full-featured transparent Chromium browser for Windows 11 combining Chromium's power with Fluent Design aesthetics—featuring true Alpha, Acrylic, and Mica transparency, auto-hide vertical/horizontal tabs, and a custom x64 installer.",
+    challenge:
+      "Rendering true Alpha, Acrylic, and Mica glass translucency on top of Chromium while preserving full browser capabilities including Google OAuth, Chrome extensions, crash-safe session restoration, multi-profile isolation, and DPAPI-secured password storage.",
+    contribution:
+      "Engineered the Electron, Chromium, React, TypeScript, and Node.js browser integrating Windows DWM & DPAPI, real-time omnibox search suggestions, smooth auto-hide vertical and horizontal tabs, bookmarks, downloads, built-in password management, and a custom Windows x64 installer.",
+    technologies: [
+      "Electron",
+      "Chromium",
+      "React",
+      "TypeScript",
+      "Vite",
+      "Node.js",
+      "Windows DWM",
+      "DPAPI",
+    ],
+    image: "/images/project_chrome_glass.jpg",
+    imageAlt:
+      "Chrome Glass transparent Chromium browser new tab page featuring glassmorphic search bar, quick-access shortcuts, and Windows 11 translucent styling",
+    secondaryUrl: {
+      label: "Download v1.0.0",
+      href: "https://github.com/ravimanivel/ChromeGlass/releases/tag/v1.0.0",
+    },
+    githubUrl: "https://github.com/ravimanivel/ChromeGlass/",
+  },
+  {
+    id: "agentguard-ai-payment-firewall",
+    index: "02",
     title: "AgentGuard AI – AI Payment Firewall",
     category: "AI Payment Security",
     year: "2025",
@@ -28,7 +59,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
   },
   {
     id: "sbfr-digital-banking-platform",
-    index: "02",
+    index: "03",
     title: "SBFR Digital Banking Platform",
     category: "Full Stack Banking",
     year: "2025",
@@ -54,7 +85,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
   },
   {
     id: "finora-personal-finance-manager",
-    index: "03",
+    index: "04",
     title: "FINORA – Personal Finance Manager",
     category: "Personal Finance & AI",
     year: "2025",
@@ -80,7 +111,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
   },
   {
     id: "institutional-erp-system",
-    index: "04",
+    index: "05",
     title: "Institutional ERP System",
     category: "Enterprise Platform",
     year: "2025 – Present",
@@ -108,7 +139,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
   },
   {
     id: "exam-invigilator-allocation",
-    index: "05",
+    index: "06",
     title: "Exam Invigilator Allocation System",
     category: "Institutional Automation",
     year: "2024 – 2025",

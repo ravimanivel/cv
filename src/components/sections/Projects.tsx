@@ -13,6 +13,7 @@ import { cn } from "@/lib/utils";
 
 const PROJECT_FILTERS = [
   "All Projects",
+  "Desktop Apps",
   "AI & FinTech",
   "Enterprise Systems",
 ] as const;
@@ -27,6 +28,11 @@ export function Projects() {
 
   const visibleProjects = React.useMemo(() => {
     if (activeFilter === "All Projects") return FEATURED_PROJECTS;
+    if (activeFilter === "Desktop Apps") {
+      return FEATURED_PROJECTS.filter((p) =>
+        ["chrome-glass-browser"].includes(p.id)
+      );
+    }
     if (activeFilter === "AI & FinTech") {
       return FEATURED_PROJECTS.filter((p) =>
         [
